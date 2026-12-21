@@ -134,4 +134,3 @@ I use Python, SQL, and Power BI to clean data, investigate business questions, a
 - Email: Harsh692002@gmail.com
 - LinkedIn: [Harshit Verma](https://www.linkedin.com/in/harshit-verma-468b94398)
 - GitHub: [Harshitverma816](https://github.com/Harshitverma816)
-- Project repository: [Startup Funding Analysis](https://github.com/Harshitverma816/Startup_funding_analysis)
